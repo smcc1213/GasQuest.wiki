@@ -14,7 +14,6 @@ Here are pictures of the different pages:
 
 ![ProfileWitoutPic](https://user-images.githubusercontent.com/64273536/165026789-84420b25-ae93-462d-85b4-17db9e32f4f5.PNG)
 ![ProfileWithInfo](https://user-images.githubusercontent.com/64273536/165026796-035a568a-5b46-4bd4-9536-cc3f441d6c60.PNG)
-
 ![AddVehiclePage](https://user-images.githubusercontent.com/64273536/165026817-6b4441d8-74f8-4fbf-b53a-e82a7b85f309.PNG)
 ![AddFillupPage](https://user-images.githubusercontent.com/64273536/165026823-2567318c-0149-4382-86c5-d65d88c4f10c.PNG)
 
