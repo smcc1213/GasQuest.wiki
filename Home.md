@@ -1,1 +1,1 @@
-Please view the Wiki on Adam and Sean's shared Repo
+[Please view the wiki on Adam and Sean's shared repo](https://github.com/SE-Side-Projects/GasQuest/wiki)
